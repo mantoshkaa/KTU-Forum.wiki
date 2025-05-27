@@ -46,9 +46,26 @@ Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
 <img width="383" alt="image" src="https://github.com/user-attachments/assets/eb403549-4394-4969-8bab-17fdb5b50452" />
 <img width="382" alt="image" src="https://github.com/user-attachments/assets/5b86caa0-1680-425a-8c36-288832bd0829" />
 
+## **Instrukcija vartotojui**
+_____________________________
+Atidaręs puslapį vartotojas privalo susikurti paskyrą, kad galėtų siųsti žinutes. Kad susikurti paskyrą vartotojas turi paspausti ant “Login” ---> “Create an account” ir tada įvesti norimą vardą, slaptažodį, bei elektroninį paštą ir paspausti “Register”. Jei tai jau registruotas vartotojas, galima prisijungti. 
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/4255f953-51ac-4368-9bb3-aa466fdcb00f" />
+Užsiregistravus ir prisijungus galima siųsti žinutes. Tam reikia paspausti ant “Rooms” ir pasirinkti vieną iš trijų kambarių (Šiuo atvejų paspaudžiama ant “Mess Hall” kortelės). Paspaudus ant kortelės matomos praeities žinutės (jei jų yra), bei naujos žinutės laukelis, kur galima įrašyti savo norimą žinutę ir paspausti “Send” arba klaviatūros klavišą ”Enter”. Išsiųsta žinutė atsiras iššiustų žinučių laukelyje. 
+<img width="473" alt="image" src="https://github.com/user-attachments/assets/88fbabf9-fc40-4eea-a707-d95e1dd6571e" />
 
+![image](https://github.com/user-attachments/assets/41054a64-45e8-4107-a629-cbf04973147d)
 
+Galima atlikti 5 penkias pagrindines funkcijas žinutėms:
+![image](https://github.com/user-attachments/assets/e0d1e980-594a-41dc-aace-fb12e2ecd214)
 
+* Pažymėti, kad žinutė patinka (“like” mygtukas)
+* Atsakyti į kito vartotojo arba į savo žinutę
+
+![image](https://github.com/user-attachments/assets/72031bea-0184-4e84-b8d8-170164ea5d56)
+Čia, įvedus atsakymo žinutę ir paspaudus “Send” arba klaviatūros mygtuką “Enter”, bus galima išsiųsti atsakymą. Paspaudus “X” mygtuką atsakymo žinutė bus atšaukiama.
+
+* Redaguoti savo jau išsiųstą žinutę
+![image](https://github.com/user-attachments/assets/67a139a6-68db-49a1-8dcb-f7ecb05f814b)
 
 
 
