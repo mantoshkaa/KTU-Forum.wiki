@@ -80,3 +80,13 @@ Viešasis profilis yra pasiekiamas:
 * paspaudus ant kito vartotojo žinutės jei tai bendras pokalbių kambarys ir pasirinkus “View profile” mygtuką
 * Pažiūrėjus į tuo metu prisijungusių vartotojų sąrašą ir paspaudus ant norimo vartotojo
 * Privačiuose pokalbiuose paspaudus ant gavėjo vartotojo vardo pokalbio viršuje
+![image](https://github.com/user-attachments/assets/dfb0eeb1-b827-459c-a5d0-5aba7cdae9c0)
+Norint parašyti ne viešą, o privačią žinutę, galima paspausti dešiniajame apatiniame kampe esančią ikoną. Ten bus matomi visi aktyvūs pokalbiai su kitais vartotojais. Jei pokalbių nėra, Galima paspausti “New message”, ir, po pirmos išsiųstos žinutės tam vartotojui, bus sukurtas naujas pokalbis pokalbių sąraše. 
+![image](https://github.com/user-attachments/assets/3e01c28c-becc-496c-b82b-cc1839dd95c0) 
+![image](https://github.com/user-attachments/assets/b7f281c7-bea9-4543-b162-5cd82970aae7)
+Kiekvienas forumo narys turi priskirtą jam rolę. Jei tai vienas iš administratorių, vartotojui automatiškai priskiriama “admin” rolė kaip aukščiausia ir kitokia nebus rodoma.
+Jei vartotojas yra naujai užsiregistravęs ir dar neišsiuntė nei vienos žinutės, jo rolė bus “Newcomer”. Jei išsiunčia savo pirmąją žinutę - rolė patampa “Member”. Po mažiausiai 10 išsiųstų žinučių, rolė patampa “regular”. Jei paskyra buvo sukurta prieš mažiausiai 30 dienų, rolė patampa “Senior”. Šios rolės hierarchiškai didėja, todėl visada bus rodoma hierarchiškai aukščiausia turima rolė.
+![image](https://github.com/user-attachments/assets/df61d6be-38bb-4911-b967-7ef09f66cd98)
+
+
+
