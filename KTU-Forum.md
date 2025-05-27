@@ -35,6 +35,10 @@ Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
 * Frontend: Razor Pages (HTML + CSS + JavaScript)
 * Backend: C# (ASP.NET Core)
 
+## **Testavimas**
+
+<img width="439" alt="image" src="https://github.com/user-attachments/assets/1eadd9aa-4842-40b8-8240-197c6241fd7a" />
+<img width="434" alt="image" src="https://github.com/user-attachments/assets/06ac754a-3d01-4f05-ae90-77e0a264e4b7" />
 
 
 
