@@ -67,8 +67,16 @@ Galima atlikti 5 penkias pagrindines funkcijas žinutėms:
 * Redaguoti savo jau išsiųstą žinutę
 ![image](https://github.com/user-attachments/assets/67a139a6-68db-49a1-8dcb-f7ecb05f814b)
 
+Norimai pakoregavus žinutę, reikia paspausti “Save”. Tuo atveju žinutė bus koreguota ir prie tos žinutės atsiras indikatorius, kad žinutė buvo koreguota. (orginali žinutė taps nebepasiekiama).	
 
+* Ištrinti savo žinutę
+* Pažiūrėti žinutės siuntėjo viešą profilį - Jeigu tai pačio vartotojo profilis, tai mygtukas nusiunčia į privatų profilį
 
+Profilių tipai yra du: viešasis ir privatus. Privatų savo profilį kiekvienas vartotojas prisijungęs gali pasiekti paspaudęs “Profile” mygtuką viršuje.
+![image](https://github.com/user-attachments/assets/3d28a053-cb6c-49ea-a204-c14b2f3dd498)
+Privačiame profilyje galima matyti pagrindinę informaciją apie save, ją keisti bei ištrinti visą paskyrą.
 
-
-
+Viešasis profilis yra pasiekiamas:
+* paspaudus ant kito vartotojo žinutės jei tai bendras pokalbių kambarys ir pasirinkus “View profile” mygtuką
+* Pažiūrėjus į tuo metu prisijungusių vartotojų sąrašą ir paspaudus ant norimo vartotojo
+* Privačiuose pokalbiuose paspaudus ant gavėjo vartotojo vardo pokalbio viršuje
