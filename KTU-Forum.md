@@ -39,6 +39,9 @@ Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
 
 <img width="439" alt="image" src="https://github.com/user-attachments/assets/1eadd9aa-4842-40b8-8240-197c6241fd7a" />
 <img width="434" alt="image" src="https://github.com/user-attachments/assets/06ac754a-3d01-4f05-ae90-77e0a264e4b7" />
+<img width="456" alt="image" src="https://github.com/user-attachments/assets/c3ee01a7-9a6c-411a-9f65-d8a4ae89e015" />
+
+
 
 
 
