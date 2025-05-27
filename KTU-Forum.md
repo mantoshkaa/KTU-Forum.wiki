@@ -58,7 +58,8 @@ Atidaręs puslapį vartotojas privalo susikurti paskyrą, kad galėtų siųsti �
 Susikūrus paskyra vartotojas nukreipiamas į prisijugimo puslapį : 
 
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/f2d46f8f-5893-4aad-8c82-3673802109c4" />
-Jeigu vartotojas pamiršta slaptažodį, jis gali paspausti "Forgot password" ir jam bus išsiunčiama slaptažodžio keitimo nuoroda.
+Jeigu vartotojas pamiršta slaptažodį, jis gali paspausti "Forgot password" ir jam bus išsiunčiama slaptažodžio keitimo nuoroda:
+
 ![image](https://github.com/user-attachments/assets/5874b44c-4a7e-4d02-8df4-160c29d3b34b)
 
 
