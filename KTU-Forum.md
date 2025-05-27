@@ -12,7 +12,7 @@ Kauno technologijos unversiteto studentai:
 ____________________
 KTU Forumas – tai vidinis bendravimo ir diskusijų įrankis, skirtas KTU bendruomenei. Forumas sukurtas siekiant palengvinti kasdienį studentų ir dėstytojų bendravimą, žinių mainus bei bendradarbiavimą įvairiose akademinėse ir neformalaus pobūdžio temose.
 
-# Pagrindinės forumo funkcijos
+## Pagrindinės forumo funkcijos ##
 
 * Prisijungimas su individualia paskyra (tik KTU paštu)
 * Vieši pokalbių kambariai, suskirstyti pagal temas:
@@ -27,6 +27,8 @@ KTU Forumas – tai vidinis bendravimo ir diskusijų įrankis, skirtas KTU bendr
 * Senior (Vyresnysis narys - aktyvus narys virš mėnesio)
 * Expert (Ekspertas - išrinktas administratorių, aktyviai prisidedantis prie bendruomenės savo išmintimi bei iniciatyva.)
 * Admin (Administratorius) 
+____________________
+
 
 
 
