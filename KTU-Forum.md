@@ -54,17 +54,20 @@ _____________________________
 Atidaręs puslapį vartotojas privalo susikurti paskyrą, kad galėtų siųsti žinutes. Kad susikurti paskyrą vartotojas turi paspausti ant “Login” ---> “Create an account” ir tada įvesti norimą vardą, slaptažodį, bei elektroninį paštą ir paspausti “Register”. Jei tai jau registruotas vartotojas, galima prisijungti. 
 <img width="460" alt="image" src="https://github.com/user-attachments/assets/4255f953-51ac-4368-9bb3-aa466fdcb00f" />
 Užsiregistravus ir prisijungus galima siųsti žinutes. Tam reikia paspausti ant “Rooms” ir pasirinkti vieną iš trijų kambarių (Šiuo atvejų paspaudžiama ant “Mess Hall” kortelės). Paspaudus ant kortelės matomos praeities žinutės (jei jų yra), bei naujos žinutės laukelis, kur galima įrašyti savo norimą žinutę ir paspausti “Send” arba klaviatūros klavišą ”Enter”. Išsiųsta žinutė atsiras iššiustų žinučių laukelyje. 
+
 <img width="473" alt="image" src="https://github.com/user-attachments/assets/88fbabf9-fc40-4eea-a707-d95e1dd6571e" />
 
 ![image](https://github.com/user-attachments/assets/41054a64-45e8-4107-a629-cbf04973147d)
 
 Galima atlikti 5 penkias pagrindines funkcijas žinutėms:
+
 ![image](https://github.com/user-attachments/assets/e0d1e980-594a-41dc-aace-fb12e2ecd214)
 
 * Pažymėti, kad žinutė patinka (“like” mygtukas)
 * Atsakyti į kito vartotojo arba į savo žinutę
 
 ![image](https://github.com/user-attachments/assets/72031bea-0184-4e84-b8d8-170164ea5d56)
+
 Čia, įvedus atsakymo žinutę ir paspaudus “Send” arba klaviatūros mygtuką “Enter”, bus galima išsiųsti atsakymą. Paspaudus “X” mygtuką atsakymo žinutė bus atšaukiama.
 
 * Redaguoti savo jau išsiųstą žinutę
@@ -85,10 +88,13 @@ Viešasis profilis yra pasiekiamas:
 * Privačiuose pokalbiuose paspaudus ant gavėjo vartotojo vardo pokalbio viršuje
 ![image](https://github.com/user-attachments/assets/dfb0eeb1-b827-459c-a5d0-5aba7cdae9c0)
 Norint parašyti ne viešą, o privačią žinutę, galima paspausti dešiniajame apatiniame kampe esančią ikoną. Ten bus matomi visi aktyvūs pokalbiai su kitais vartotojais. Jei pokalbių nėra, Galima paspausti “New message”, ir, po pirmos išsiųstos žinutės tam vartotojui, bus sukurtas naujas pokalbis pokalbių sąraše. 
+
 ![image](https://github.com/user-attachments/assets/3e01c28c-becc-496c-b82b-cc1839dd95c0) 
 ![image](https://github.com/user-attachments/assets/b7f281c7-bea9-4543-b162-5cd82970aae7)
+
 Kiekvienas forumo narys turi priskirtą jam rolę. Jei tai vienas iš administratorių, vartotojui automatiškai priskiriama “admin” rolė kaip aukščiausia ir kitokia nebus rodoma.
 Jei vartotojas yra naujai užsiregistravęs ir dar neišsiuntė nei vienos žinutės, jo rolė bus “Newcomer”. Jei išsiunčia savo pirmąją žinutę - rolė patampa “Member”. Po mažiausiai 10 išsiųstų žinučių, rolė patampa “regular”. Jei paskyra buvo sukurta prieš mažiausiai 30 dienų, rolė patampa “Senior”. Šios rolės hierarchiškai didėja, todėl visada bus rodoma hierarchiškai aukščiausia turima rolė.
+
 ![image](https://github.com/user-attachments/assets/df61d6be-38bb-4911-b967-7ef09f66cd98)
 
 
