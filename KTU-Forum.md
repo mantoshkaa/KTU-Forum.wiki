@@ -28,6 +28,13 @@ KTU Forumas – tai vidinis bendravimo ir diskusijų įrankis, skirtas KTU bendr
 * Expert (Ekspertas - išrinktas administratorių, aktyviai prisidedantis prie bendruomenės savo išmintimi bei iniciatyva.)
 * Admin (Administratorius) 
 ____________________
+## **Techninės detalės**
+
+Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
+* Duomenų bazė: PostgreSQL + Entity Framework Core (C# ORM)
+* Frontend: Razor Pages (HTML + CSS + JavaScript)
+* Backend: C# (ASP.NET Core)
+
 
 
 
