@@ -55,6 +55,13 @@ Atidaręs puslapį vartotojas privalo susikurti paskyrą, kad galėtų siųsti �
 
 <img src="https://github.com/user-attachments/assets/4255f953-51ac-4368-9bb3-aa466fdcb00f" alt="Registracija" width="60%" align="center"/>
 
+Susikūrus paskyra vartotojas nukreipiamas į prisijugimo puslapį : 
+
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/f2d46f8f-5893-4aad-8c82-3673802109c4" />
+Jeigu vartotojas pamiršta slaptažodį, jis gali paspausti "Forgot password" ir jam bus išsiunčiama slaptažodžio keitimo nuoroda.
+![image](https://github.com/user-attachments/assets/5874b44c-4a7e-4d02-8df4-160c29d3b34b)
+
+
 Užsiregistravus ir prisijungus galima siųsti žinutes. Tam reikia paspausti ant “Rooms” ir pasirinkti vieną iš trijų kambarių.
 
 <img src="https://github.com/user-attachments/assets/88fbabf9-fc40-4eea-a707-d95e1dd6571e" alt="Kambario pasirinkimas" width="60%" align="center"/>
