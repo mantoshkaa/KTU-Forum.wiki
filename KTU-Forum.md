@@ -37,6 +37,7 @@ Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
 
 ## **Testavimas**
 
+<div style="text-align: center;">
 <img width="439" alt="image" src="https://github.com/user-attachments/assets/1eadd9aa-4842-40b8-8240-197c6241fd7a" />
 <img width="434" alt="image" src="https://github.com/user-attachments/assets/06ac754a-3d01-4f05-ae90-77e0a264e4b7" />
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/c3ee01a7-9a6c-411a-9f65-d8a4ae89e015" />
@@ -45,7 +46,7 @@ Projektas kurtas naudojant ASP.NET Core Razor Pages technologiją su C# kalba.
 <img width="454" alt="image" src="https://github.com/user-attachments/assets/c97f5cb2-d431-4aec-83e0-308b743b8cb0" />
 <img width="383" alt="image" src="https://github.com/user-attachments/assets/eb403549-4394-4969-8bab-17fdb5b50452" />
 <img width="382" alt="image" src="https://github.com/user-attachments/assets/5b86caa0-1680-425a-8c36-288832bd0829" />
-
+</div>
 ## **Instrukcija vartotojui**
 _____________________________
 Atidaręs puslapį vartotojas privalo susikurti paskyrą, kad galėtų siųsti žinutes. Kad susikurti paskyrą vartotojas turi paspausti ant “Login” ---> “Create an account” ir tada įvesti norimą vardą, slaptažodį, bei elektroninį paštą ir paspausti “Register”. Jei tai jau registruotas vartotojas, galima prisijungti. 
